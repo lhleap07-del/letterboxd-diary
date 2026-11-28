@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-27T18:14:18.221Z",
+  "generatedAt": "2026-11-28T16:55:47.524Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12553,21 +12553,21 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "films": [
       {
-        "date": "2024-11-27",
-        "title": "The Batman",
-        "year": "2022",
-        "rating": 4.5,
-        "rewatch": true,
+        "date": "2023-11-28",
+        "title": "Arrival",
+        "year": "2016",
+        "rating": 5,
+        "rewatch": false,
         "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/the-batman/1/",
+        "url": "https://letterboxd.com/kennypickettfan/film/arrival-2016/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:348914",
-        "lid": "eDGs",
-        "slug": "the-batman"
+        "filmUid": "film:257426",
+        "lid": "aNGk",
+        "slug": "arrival-2016"
       }
     ]
   },
