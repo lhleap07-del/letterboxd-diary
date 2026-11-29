@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-28T16:55:47.524Z",
+  "generatedAt": "2026-11-29T16:58:15.141Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 129,
-    "daysActive": 112,
+    "films": 130,
+    "daysActive": 113,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 37,
-    "liked": 84
+    "rewatches": 38,
+    "liked": 85
   },
   "monthLabels": [
     {
@@ -9606,10 +9606,24 @@
       "date": "2026-11-28",
       "week": 99,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Ran",
+          "year": "1985",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:45108",
+          "lid": "1Tlu",
+          "slug": "ran"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/28/"
     },
@@ -12550,28 +12564,48 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/25/"
+    },
+    {
+      "date": "2026-11-28",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Ran",
+          "year": "1985",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:45108",
+          "lid": "1Tlu",
+          "slug": "ran"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/28/"
     }
   ],
   "onThisDay": {
-    "date": "2026-11-28",
-    "films": [
-      {
-        "date": "2023-11-28",
-        "title": "Arrival",
-        "year": "2016",
-        "rating": 5,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/arrival-2016/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:257426",
-        "lid": "aNGk",
-        "slug": "arrival-2016"
-      }
-    ]
+    "date": "2026-11-29",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-11-28",
+      "title": "Ran",
+      "year": "1985",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:45108",
+      "lid": "1Tlu",
+      "slug": "ran"
+    },
     {
       "date": "2026-11-25",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -12781,23 +12815,23 @@
       "filmUid": "film:51994",
       "lid": "2bg8",
       "slug": "heat-1995"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Black Swan",
-      "year": "2010",
-      "rating": 5,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/black-swan/2/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:20956",
-      "lid": "Sw0",
-      "slug": "black-swan"
     }
   ],
   "diary": [
+    {
+      "date": "2026-11-28",
+      "title": "Ran",
+      "year": "1985",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:45108",
+      "lid": "1Tlu",
+      "slug": "ran"
+    },
     {
       "date": "2026-11-25",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -18662,33 +18696,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 92,
-      "distinctFilms": 79,
+      "entries": 93,
+      "distinctFilms": 80,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-11-25",
-      "spanDays": 328,
-      "daysActive": 80,
+      "lastEntry": "2026-11-28",
+      "spanDays": 331,
+      "daysActive": 81,
       "multiFilmDays": 10,
-      "rewatches": 32,
-      "liked": 64,
-      "rated": 92,
+      "rewatches": 33,
+      "liked": 65,
+      "rated": 93,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 81,
+        "older": 82,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 60,
-        "rewatches": 32
+        "rewatches": 33
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 92
+        "notReviewed": 93
       },
       "averageRating": 4.1,
       "perDay": 0.28,
       "perWeek": 2,
-      "perMonth": 8.5,
+      "perMonth": 8.6,
       "streak": {
         "length": 7,
         "startDate": "2026-10-07",
@@ -18707,8 +18741,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 92,
-          "days": 80
+          "films": 93,
+          "days": 81
         }
       ],
       "perWeekday": [
@@ -18718,7 +18752,7 @@
         8,
         14,
         18,
-        19
+        20
       ],
       "perMonthOfYear": [
         10,
@@ -18731,7 +18765,7 @@
         8,
         7,
         20,
-        13,
+        14,
         0
       ],
       "monthSeries": [
@@ -18777,7 +18811,7 @@
         },
         {
           "month": "2026-11",
-          "count": 13
+          "count": 14
         }
       ],
       "weekSeries": [
@@ -19067,7 +19101,7 @@
           "week": 48,
           "start": "2026-11-23",
           "end": "2026-11-29",
-          "count": 3
+          "count": 4
         },
         {
           "week": 49,
@@ -19127,7 +19161,7 @@
         },
         {
           "rating": 4.5,
-          "count": 24
+          "count": 25
         },
         {
           "rating": 5,
@@ -19162,7 +19196,7 @@
         {
           "decade": 1980,
           "label": "1980s",
-          "count": 7,
+          "count": 8,
           "averageRating": 4.5
         },
         {
@@ -19351,18 +19385,18 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 92,
+          "n": 93,
           "kind": "latest",
-          "date": "2026-11-25",
-          "title": "The Hunger Games: Sunrise on the Reaping",
-          "year": "2026",
-          "rating": 4,
-          "url": "https://letterboxd.com/kennypickettfan/film/the-hunger-games-sunrise-on-the-reaping/",
+          "date": "2026-11-28",
+          "title": "Ran",
+          "year": "1985",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:1182692",
-          "lid": "NCIM",
-          "slug": "the-hunger-games-sunrise-on-the-reaping"
+          "filmUid": "film:45108",
+          "lid": "1Tlu",
+          "slug": "ran"
         }
       ]
     }
@@ -19370,28 +19404,28 @@
   "allTime": {
     "scope": "all",
     "films": 306,
-    "entries": 292,
+    "entries": 293,
     "distinctFilms": 247,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-11-25",
-    "spanDays": 1206,
-    "daysActive": 172,
+    "lastEntry": "2026-11-28",
+    "spanDays": 1209,
+    "daysActive": 173,
     "multiFilmDays": 24,
-    "rewatches": 51,
-    "liked": 171,
-    "rated": 291,
+    "rewatches": 52,
+    "liked": 172,
+    "rated": 292,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 259,
+      "older": 260,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 241,
-      "rewatches": 51
+      "rewatches": 52
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 292
+      "notReviewed": 293
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19430,8 +19464,8 @@
       },
       {
         "year": 2026,
-        "films": 92,
-        "days": 80
+        "films": 93,
+        "days": 81
       }
     ],
     "perWeekday": [
@@ -19441,7 +19475,7 @@
       26,
       27,
       32,
-      35
+      36
     ],
     "perMonthOfYear": [
       28,
@@ -19454,7 +19488,7 @@
       103,
       8,
       22,
-      32,
+      33,
       29
     ],
     "monthSeries": [
@@ -19616,7 +19650,7 @@
       },
       {
         "month": "2026-11",
-        "count": 13
+        "count": 14
       }
     ],
     "weekSeries": [],
@@ -19651,7 +19685,7 @@
       },
       {
         "rating": 4.5,
-        "count": 63
+        "count": 64
       },
       {
         "rating": 5,
@@ -19692,7 +19726,7 @@
       {
         "decade": 1980,
         "label": "1980s",
-        "count": 22,
+        "count": 23,
         "averageRating": 4
       },
       {
@@ -19912,6 +19946,16 @@
         "averageRating": 4
       },
       {
+        "title": "Ran",
+        "year": "1985",
+        "url": "https://letterboxd.com/kennypickettfan/film/ran/",
+        "filmUid": "film:45108",
+        "lid": "1Tlu",
+        "slug": "ran",
+        "views": 2,
+        "averageRating": 4.5
+      },
+      {
         "title": "Rogue One: A Star Wars Story",
         "year": "2016",
         "url": "https://letterboxd.com/kennypickettfan/film/rogue-one-a-star-wars-story/",
@@ -20089,18 +20133,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 292,
+        "n": 293,
         "kind": "latest",
-        "date": "2026-11-25",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "year": "2026",
-        "rating": 4,
-        "url": "https://letterboxd.com/kennypickettfan/film/the-hunger-games-sunrise-on-the-reaping/",
+        "date": "2026-11-28",
+        "title": "Ran",
+        "year": "1985",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1182692",
-        "lid": "NCIM",
-        "slug": "the-hunger-games-sunrise-on-the-reaping"
+        "filmUid": "film:45108",
+        "lid": "1Tlu",
+        "slug": "ran"
       }
     ]
   }
