@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-29T16:58:15.141Z",
+  "generatedAt": "2026-11-30T21:28:30.211Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12588,8 +12588,23 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-11-29",
-    "films": []
+    "date": "2026-11-30",
+    "films": [
+      {
+        "date": "2023-11-30",
+        "title": "Portrait of a Lady on Fire",
+        "year": "2019",
+        "rating": 4,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/portrait-of-a-lady-on-fire/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:460830",
+        "lid": "jkPq",
+        "slug": "portrait-of-a-lady-on-fire"
+      }
+    ]
   },
   "recent": [
     {
