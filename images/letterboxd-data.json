@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-11-30T21:28:30.211Z",
+  "generatedAt": "2026-12-02T05:50:17.479Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 130,
-    "daysActive": 113,
+    "films": 131,
+    "daysActive": 114,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 38,
-    "liked": 85
+    "rewatches": 39,
+    "liked": 86
   },
   "monthLabels": [
     {
@@ -9642,10 +9642,24 @@
       "date": "2026-11-30",
       "week": 100,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Thief",
+          "year": "1981",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:45224",
+          "lid": "1TEc",
+          "slug": "thief"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/30/"
     },
@@ -12585,28 +12599,63 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/28/"
+    },
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Thief",
+          "year": "1981",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:45224",
+          "lid": "1TEc",
+          "slug": "thief"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/30/"
     }
   ],
   "onThisDay": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "films": [
       {
-        "date": "2023-11-30",
-        "title": "Portrait of a Lady on Fire",
-        "year": "2019",
+        "date": "2023-12-02",
+        "title": "Oldboy",
+        "year": "2003",
         "rating": 4,
         "rewatch": false,
         "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/portrait-of-a-lady-on-fire/",
+        "url": "https://letterboxd.com/kennypickettfan/film/oldboy/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:460830",
-        "lid": "jkPq",
-        "slug": "portrait-of-a-lady-on-fire"
+        "filmUid": "film:51454",
+        "lid": "29R2",
+        "slug": "oldboy"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "Thief",
+      "year": "1981",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:45224",
+      "lid": "1TEc",
+      "slug": "thief"
+    },
     {
       "date": "2026-11-28",
       "title": "Ran",
@@ -12816,23 +12865,23 @@
       "filmUid": "film:235388",
       "lid": "9SlO",
       "slug": "war-dogs-2016"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "Heat",
-      "year": "1995",
-      "rating": 4.5,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/heat-1995/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:51994",
-      "lid": "2bg8",
-      "slug": "heat-1995"
     }
   ],
   "diary": [
+    {
+      "date": "2026-11-30",
+      "title": "Thief",
+      "year": "1981",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:45224",
+      "lid": "1TEc",
+      "slug": "thief"
+    },
     {
       "date": "2026-11-28",
       "title": "Ran",
@@ -18711,28 +18760,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 93,
+      "entries": 94,
       "distinctFilms": 80,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-11-28",
-      "spanDays": 331,
-      "daysActive": 81,
+      "lastEntry": "2026-11-30",
+      "spanDays": 333,
+      "daysActive": 82,
       "multiFilmDays": 10,
-      "rewatches": 33,
-      "liked": 65,
-      "rated": 93,
+      "rewatches": 34,
+      "liked": 66,
+      "rated": 94,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 82,
+        "older": 83,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 60,
-        "rewatches": 33
+        "rewatches": 34
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 93
+        "notReviewed": 94
       },
       "averageRating": 4.1,
       "perDay": 0.28,
@@ -18756,13 +18805,13 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 93,
-          "days": 81
+          "films": 94,
+          "days": 82
         }
       ],
       "perWeekday": [
         16,
-        8,
+        9,
         9,
         8,
         14,
@@ -18780,7 +18829,7 @@
         8,
         7,
         20,
-        14,
+        15,
         0
       ],
       "monthSeries": [
@@ -18826,7 +18875,7 @@
         },
         {
           "month": "2026-11",
-          "count": 14
+          "count": 15
         }
       ],
       "weekSeries": [
@@ -19122,7 +19171,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 0
+          "count": 1
         },
         {
           "week": 50,
@@ -19176,7 +19225,7 @@
         },
         {
           "rating": 4.5,
-          "count": 25
+          "count": 26
         },
         {
           "rating": 5,
@@ -19211,7 +19260,7 @@
         {
           "decade": 1980,
           "label": "1980s",
-          "count": 8,
+          "count": 9,
           "averageRating": 4.5
         },
         {
@@ -19331,6 +19380,16 @@
           "averageRating": 5
         },
         {
+          "title": "Thief",
+          "year": "1981",
+          "url": "https://letterboxd.com/kennypickettfan/film/thief/",
+          "filmUid": "film:45224",
+          "lid": "1TEc",
+          "slug": "thief",
+          "views": 2,
+          "averageRating": 4.5
+        },
+        {
           "title": "Whiplash",
           "year": "2014",
           "url": "https://letterboxd.com/kennypickettfan/film/whiplash-2014/1/",
@@ -19400,18 +19459,18 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 93,
+          "n": 94,
           "kind": "latest",
-          "date": "2026-11-28",
-          "title": "Ran",
-          "year": "1985",
+          "date": "2026-11-30",
+          "title": "Thief",
+          "year": "1981",
           "rating": 4.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+          "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:45108",
-          "lid": "1Tlu",
-          "slug": "ran"
+          "filmUid": "film:45224",
+          "lid": "1TEc",
+          "slug": "thief"
         }
       ]
     }
@@ -19419,28 +19478,28 @@
   "allTime": {
     "scope": "all",
     "films": 306,
-    "entries": 293,
+    "entries": 294,
     "distinctFilms": 247,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-11-28",
-    "spanDays": 1209,
-    "daysActive": 173,
+    "lastEntry": "2026-11-30",
+    "spanDays": 1211,
+    "daysActive": 174,
     "multiFilmDays": 24,
-    "rewatches": 52,
-    "liked": 172,
-    "rated": 292,
+    "rewatches": 53,
+    "liked": 173,
+    "rated": 293,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 260,
+      "older": 261,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 241,
-      "rewatches": 52
+      "rewatches": 53
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 293
+      "notReviewed": 294
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19479,13 +19538,13 @@
       },
       {
         "year": 2026,
-        "films": 93,
-        "days": 81
+        "films": 94,
+        "days": 82
       }
     ],
     "perWeekday": [
       38,
-      21,
+      22,
       113,
       26,
       27,
@@ -19503,7 +19562,7 @@
       103,
       8,
       22,
-      33,
+      34,
       29
     ],
     "monthSeries": [
@@ -19665,7 +19724,7 @@
       },
       {
         "month": "2026-11",
-        "count": 14
+        "count": 15
       }
     ],
     "weekSeries": [],
@@ -19700,7 +19759,7 @@
       },
       {
         "rating": 4.5,
-        "count": 64
+        "count": 65
       },
       {
         "rating": 5,
@@ -19741,7 +19800,7 @@
       {
         "decade": 1980,
         "label": "1980s",
-        "count": 23,
+        "count": 24,
         "averageRating": 4
       },
       {
@@ -20051,6 +20110,16 @@
         "averageRating": 4.5
       },
       {
+        "title": "Thief",
+        "year": "1981",
+        "url": "https://letterboxd.com/kennypickettfan/film/thief/",
+        "filmUid": "film:45224",
+        "lid": "1TEc",
+        "slug": "thief",
+        "views": 2,
+        "averageRating": 4.5
+      },
+      {
         "title": "War Dogs",
         "year": "2016",
         "url": "https://letterboxd.com/kennypickettfan/film/war-dogs-2016/",
@@ -20148,18 +20217,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 293,
+        "n": 294,
         "kind": "latest",
-        "date": "2026-11-28",
-        "title": "Ran",
-        "year": "1985",
+        "date": "2026-11-30",
+        "title": "Thief",
+        "year": "1981",
         "rating": 4.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/ran/1/",
+        "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:45108",
-        "lid": "1Tlu",
-        "slug": "ran"
+        "filmUid": "film:45224",
+        "lid": "1TEc",
+        "slug": "thief"
       }
     ]
   }
