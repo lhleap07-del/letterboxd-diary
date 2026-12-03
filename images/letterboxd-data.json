@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-02T05:50:17.479Z",
+  "generatedAt": "2026-12-03T10:18:18.566Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12623,21 +12623,49 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "films": [
       {
-        "date": "2023-12-02",
-        "title": "Oldboy",
-        "year": "2003",
+        "date": "2025-12-03",
+        "title": "Star Wars",
+        "year": "1977",
+        "rating": 4,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/star-wars/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:2706",
+        "lid": "72s",
+        "slug": "star-wars"
+      },
+      {
+        "date": "2025-12-03",
+        "title": "Rogue One: A Star Wars Story",
+        "year": "2016",
+        "rating": 4.5,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/rogue-one-a-star-wars-story/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:258128",
+        "lid": "aPvy",
+        "slug": "rogue-one-a-star-wars-story"
+      },
+      {
+        "date": "2023-12-03",
+        "title": "Phantom Thread",
+        "year": "2017",
         "rating": 4,
         "rewatch": false,
         "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/oldboy/",
+        "url": "https://letterboxd.com/kennypickettfan/film/phantom-thread/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:51454",
-        "lid": "29R2",
-        "slug": "oldboy"
+        "filmUid": "film:335384",
+        "lid": "e4uc",
+        "slug": "phantom-thread"
       }
     ]
   },
