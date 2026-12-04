@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-03T10:18:18.566Z",
+  "generatedAt": "2026-12-04T17:02:41.575Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 131,
-    "daysActive": 114,
+    "films": 132,
+    "daysActive": 115,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 39,
-    "liked": 86
+    "rewatches": 40,
+    "liked": 87
   },
   "monthLabels": [
     {
@@ -9689,10 +9689,24 @@
       "date": "2026-12-03",
       "week": 100,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "All Quiet on the Western Front",
+          "year": "2022",
+          "rating": 5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:16530",
+          "lid": "H08",
+          "slug": "all-quiet-on-the-western-front-2022"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/03/"
     },
@@ -12620,56 +12634,48 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/11/30/"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "All Quiet on the Western Front",
+          "year": "2022",
+          "rating": 5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:16530",
+          "lid": "H08",
+          "slug": "all-quiet-on-the-western-front-2022"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/03/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-03",
-    "films": [
-      {
-        "date": "2025-12-03",
-        "title": "Star Wars",
-        "year": "1977",
-        "rating": 4,
-        "rewatch": true,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/star-wars/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:2706",
-        "lid": "72s",
-        "slug": "star-wars"
-      },
-      {
-        "date": "2025-12-03",
-        "title": "Rogue One: A Star Wars Story",
-        "year": "2016",
-        "rating": 4.5,
-        "rewatch": true,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/rogue-one-a-star-wars-story/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:258128",
-        "lid": "aPvy",
-        "slug": "rogue-one-a-star-wars-story"
-      },
-      {
-        "date": "2023-12-03",
-        "title": "Phantom Thread",
-        "year": "2017",
-        "rating": 4,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/phantom-thread/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:335384",
-        "lid": "e4uc",
-        "slug": "phantom-thread"
-      }
-    ]
+    "date": "2026-12-04",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "All Quiet on the Western Front",
+      "year": "2022",
+      "rating": 5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:16530",
+      "lid": "H08",
+      "slug": "all-quiet-on-the-western-front-2022"
+    },
     {
       "date": "2026-11-30",
       "title": "Thief",
@@ -12879,23 +12885,23 @@
       "filmUid": "film:50932",
       "lid": "28uQ",
       "slug": "a-bronx-tale"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "War Dogs",
-      "year": "2016",
-      "rating": 4,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/war-dogs-2016/1/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:235388",
-      "lid": "9SlO",
-      "slug": "war-dogs-2016"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-03",
+      "title": "All Quiet on the Western Front",
+      "year": "2022",
+      "rating": 5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:16530",
+      "lid": "H08",
+      "slug": "all-quiet-on-the-western-front-2022"
+    },
     {
       "date": "2026-11-30",
       "title": "Thief",
@@ -18788,28 +18794,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 94,
-      "distinctFilms": 80,
+      "entries": 95,
+      "distinctFilms": 81,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-11-30",
-      "spanDays": 333,
-      "daysActive": 82,
+      "lastEntry": "2026-12-03",
+      "spanDays": 336,
+      "daysActive": 83,
       "multiFilmDays": 10,
-      "rewatches": 34,
-      "liked": 66,
-      "rated": 94,
+      "rewatches": 35,
+      "liked": 67,
+      "rated": 95,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 83,
+        "older": 84,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 60,
-        "rewatches": 34
+        "rewatches": 35
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 94
+        "notReviewed": 95
       },
       "averageRating": 4.1,
       "perDay": 0.28,
@@ -18833,8 +18839,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 94,
-          "days": 82
+          "films": 95,
+          "days": 83
         }
       ],
       "perWeekday": [
@@ -18842,7 +18848,7 @@
         9,
         9,
         8,
-        14,
+        15,
         18,
         20
       ],
@@ -18858,7 +18864,7 @@
         7,
         20,
         15,
-        0
+        1
       ],
       "monthSeries": [
         {
@@ -18904,6 +18910,10 @@
         {
           "month": "2026-11",
           "count": 15
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "weekSeries": [
@@ -19199,7 +19209,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 1
+          "count": 2
         },
         {
           "week": 50,
@@ -19257,7 +19267,7 @@
         },
         {
           "rating": 5,
-          "count": 20
+          "count": 21
         }
       ],
       "decades": [
@@ -19312,7 +19322,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 25,
+          "count": 26,
           "averageRating": 4
         }
       ],
@@ -19487,18 +19497,18 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 94,
+          "n": 95,
           "kind": "latest",
-          "date": "2026-11-30",
-          "title": "Thief",
-          "year": "1981",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+          "date": "2026-12-03",
+          "title": "All Quiet on the Western Front",
+          "year": "2022",
+          "rating": 5,
+          "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:45224",
-          "lid": "1TEc",
-          "slug": "thief"
+          "filmUid": "film:16530",
+          "lid": "H08",
+          "slug": "all-quiet-on-the-western-front-2022"
         }
       ]
     }
@@ -19506,28 +19516,28 @@
   "allTime": {
     "scope": "all",
     "films": 306,
-    "entries": 294,
+    "entries": 295,
     "distinctFilms": 247,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-11-30",
-    "spanDays": 1211,
-    "daysActive": 174,
+    "lastEntry": "2026-12-03",
+    "spanDays": 1214,
+    "daysActive": 175,
     "multiFilmDays": 24,
-    "rewatches": 53,
-    "liked": 173,
-    "rated": 293,
+    "rewatches": 54,
+    "liked": 174,
+    "rated": 294,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 261,
+      "older": 262,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 241,
-      "rewatches": 53
+      "rewatches": 54
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 294
+      "notReviewed": 295
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19566,8 +19576,8 @@
       },
       {
         "year": 2026,
-        "films": 94,
-        "days": 82
+        "films": 95,
+        "days": 83
       }
     ],
     "perWeekday": [
@@ -19575,7 +19585,7 @@
       22,
       113,
       26,
-      27,
+      28,
       32,
       36
     ],
@@ -19591,7 +19601,7 @@
       8,
       22,
       34,
-      29
+      30
     ],
     "monthSeries": [
       {
@@ -19753,6 +19763,10 @@
       {
         "month": "2026-11",
         "count": 15
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ],
     "weekSeries": [],
@@ -19791,7 +19805,7 @@
       },
       {
         "rating": 5,
-        "count": 40
+        "count": 41
       }
     ],
     "decades": [
@@ -19852,7 +19866,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 70,
+        "count": 71,
         "averageRating": 3.5
       }
     ],
@@ -19966,6 +19980,16 @@
         "slug": "whiplash-2014",
         "views": 3,
         "averageRating": 4.5
+      },
+      {
+        "title": "All Quiet on the Western Front",
+        "year": "2022",
+        "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/",
+        "filmUid": "film:16530",
+        "lid": "H08",
+        "slug": "all-quiet-on-the-western-front-2022",
+        "views": 2,
+        "averageRating": 5
       },
       {
         "title": "Arrival",
@@ -20245,18 +20269,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 294,
+        "n": 295,
         "kind": "latest",
-        "date": "2026-11-30",
-        "title": "Thief",
-        "year": "1981",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/thief/1/",
+        "date": "2026-12-03",
+        "title": "All Quiet on the Western Front",
+        "year": "2022",
+        "rating": 5,
+        "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:45224",
-        "lid": "1TEc",
-        "slug": "thief"
+        "filmUid": "film:16530",
+        "lid": "H08",
+        "slug": "all-quiet-on-the-western-front-2022"
       }
     ]
   }
