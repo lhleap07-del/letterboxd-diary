@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-04T17:02:41.575Z",
+  "generatedAt": "2026-12-05T17:15:46.342Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12658,8 +12658,23 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-04",
-    "films": []
+    "date": "2026-12-05",
+    "films": [
+      {
+        "date": "2023-12-05",
+        "title": "Threads",
+        "year": "1984",
+        "rating": 4.5,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/threads/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:40748",
+        "lid": "1I0g",
+        "slug": "threads"
+      }
+    ]
   },
   "recent": [
     {
