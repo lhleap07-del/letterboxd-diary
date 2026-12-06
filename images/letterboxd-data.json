@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-05T17:15:46.342Z",
+  "generatedAt": "2026-12-06T17:13:00.152Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 132,
-    "daysActive": 115,
+    "films": 133,
+    "daysActive": 116,
     "streak": 7,
     "streakFilms": 9,
     "rewatches": 40,
-    "liked": 87
+    "liked": 88
   },
   "monthLabels": [
     {
@@ -9725,10 +9725,24 @@
       "date": "2026-12-05",
       "week": 100,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Aftersun",
+          "year": "2022",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:868558",
+          "lid": "Arw0",
+          "slug": "aftersun"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/05/"
     },
@@ -12655,28 +12669,48 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/03/"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Aftersun",
+          "year": "2022",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:868558",
+          "lid": "Arw0",
+          "slug": "aftersun"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/05/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-05",
-    "films": [
-      {
-        "date": "2023-12-05",
-        "title": "Threads",
-        "year": "1984",
-        "rating": 4.5,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/threads/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:40748",
-        "lid": "1I0g",
-        "slug": "threads"
-      }
-    ]
+    "date": "2026-12-06",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-05",
+      "title": "Aftersun",
+      "year": "2022",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:868558",
+      "lid": "Arw0",
+      "slug": "aftersun"
+    },
     {
       "date": "2026-12-03",
       "title": "All Quiet on the Western Front",
@@ -12886,23 +12920,23 @@
       "filmUid": "film:51469",
       "lid": "29Ts",
       "slug": "paris-texas"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "A Bronx Tale",
-      "year": "1993",
-      "rating": 4.5,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/a-bronx-tale/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:50932",
-      "lid": "28uQ",
-      "slug": "a-bronx-tale"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-05",
+      "title": "Aftersun",
+      "year": "2022",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:868558",
+      "lid": "Arw0",
+      "slug": "aftersun"
+    },
     {
       "date": "2026-12-03",
       "title": "All Quiet on the Western Front",
@@ -18809,28 +18843,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 95,
-      "distinctFilms": 81,
+      "entries": 96,
+      "distinctFilms": 82,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-03",
-      "spanDays": 336,
-      "daysActive": 83,
+      "lastEntry": "2026-12-05",
+      "spanDays": 338,
+      "daysActive": 84,
       "multiFilmDays": 10,
       "rewatches": 35,
-      "liked": 67,
-      "rated": 95,
+      "liked": 68,
+      "rated": 96,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 84,
+        "older": 85,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 60,
+        "firstWatches": 61,
         "rewatches": 35
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 95
+        "notReviewed": 96
       },
       "averageRating": 4.1,
       "perDay": 0.28,
@@ -18854,8 +18888,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 95,
-          "days": 83
+          "films": 96,
+          "days": 84
         }
       ],
       "perWeekday": [
@@ -18865,7 +18899,7 @@
         8,
         15,
         18,
-        20
+        21
       ],
       "perMonthOfYear": [
         10,
@@ -18879,7 +18913,7 @@
         7,
         20,
         15,
-        1
+        2
       ],
       "monthSeries": [
         {
@@ -18928,7 +18962,7 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 2
         }
       ],
       "weekSeries": [
@@ -19224,7 +19258,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 2
+          "count": 3
         },
         {
           "week": 50,
@@ -19278,7 +19312,7 @@
         },
         {
           "rating": 4.5,
-          "count": 26
+          "count": 27
         },
         {
           "rating": 5,
@@ -19337,7 +19371,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 26,
+          "count": 27,
           "averageRating": 4
         }
       ],
@@ -19512,47 +19546,47 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 95,
+          "n": 96,
           "kind": "latest",
-          "date": "2026-12-03",
-          "title": "All Quiet on the Western Front",
+          "date": "2026-12-05",
+          "title": "Aftersun",
           "year": "2022",
-          "rating": 5,
-          "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:16530",
-          "lid": "H08",
-          "slug": "all-quiet-on-the-western-front-2022"
+          "filmUid": "film:868558",
+          "lid": "Arw0",
+          "slug": "aftersun"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 306,
-    "entries": 295,
-    "distinctFilms": 247,
+    "films": 307,
+    "entries": 296,
+    "distinctFilms": 248,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-03",
-    "spanDays": 1214,
-    "daysActive": 175,
+    "lastEntry": "2026-12-05",
+    "spanDays": 1216,
+    "daysActive": 176,
     "multiFilmDays": 24,
     "rewatches": 54,
-    "liked": 174,
-    "rated": 294,
+    "liked": 175,
+    "rated": 295,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 262,
+      "older": 263,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 241,
+      "firstWatches": 242,
       "rewatches": 54
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 295
+      "notReviewed": 296
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19591,8 +19625,8 @@
       },
       {
         "year": 2026,
-        "films": 95,
-        "days": 83
+        "films": 96,
+        "days": 84
       }
     ],
     "perWeekday": [
@@ -19602,7 +19636,7 @@
       26,
       28,
       32,
-      36
+      37
     ],
     "perMonthOfYear": [
       28,
@@ -19616,7 +19650,7 @@
       8,
       22,
       34,
-      30
+      31
     ],
     "monthSeries": [
       {
@@ -19781,7 +19815,7 @@
       },
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       }
     ],
     "weekSeries": [],
@@ -19816,7 +19850,7 @@
       },
       {
         "rating": 4.5,
-        "count": 65
+        "count": 66
       },
       {
         "rating": 5,
@@ -19881,7 +19915,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 71,
+        "count": 72,
         "averageRating": 3.5
       }
     ],
@@ -20284,18 +20318,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 295,
+        "n": 296,
         "kind": "latest",
-        "date": "2026-12-03",
-        "title": "All Quiet on the Western Front",
+        "date": "2026-12-05",
+        "title": "Aftersun",
         "year": "2022",
-        "rating": 5,
-        "url": "https://letterboxd.com/kennypickettfan/film/all-quiet-on-the-western-front-2022/1/",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:16530",
-        "lid": "H08",
-        "slug": "all-quiet-on-the-western-front-2022"
+        "filmUid": "film:868558",
+        "lid": "Arw0",
+        "slug": "aftersun"
       }
     ]
   }
