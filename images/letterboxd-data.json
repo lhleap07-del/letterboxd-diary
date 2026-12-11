@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-09T23:30:01.453Z",
+  "generatedAt": "2026-12-11T01:36:35.174Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 133,
-    "daysActive": 116,
+    "films": 134,
+    "daysActive": 117,
     "streak": 7,
     "streakFilms": 9,
     "rewatches": 40,
-    "liked": 88
+    "liked": 89
   },
   "monthLabels": [
     {
@@ -9783,10 +9783,24 @@
       "date": "2026-12-09",
       "week": 101,
       "weekday": 3,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "Incendies",
+          "year": "2010",
+          "rating": 5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:18627",
+          "lid": "Msm",
+          "slug": "incendies"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/09/"
     },
@@ -12690,13 +12704,48 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/05/"
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "Incendies",
+          "year": "2010",
+          "rating": 5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:18627",
+          "lid": "Msm",
+          "slug": "incendies"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/09/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "Incendies",
+      "year": "2010",
+      "rating": 5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:18627",
+      "lid": "Msm",
+      "slug": "incendies"
+    },
     {
       "date": "2026-12-05",
       "title": "Aftersun",
@@ -12906,23 +12955,23 @@
       "filmUid": "film:47914",
       "lid": "20E4",
       "slug": "punch-drunk-love"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Paris, Texas",
-      "year": "1984",
-      "rating": 4.5,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/paris-texas/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:51469",
-      "lid": "29Ts",
-      "slug": "paris-texas"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-09",
+      "title": "Incendies",
+      "year": "2010",
+      "rating": 5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:18627",
+      "lid": "Msm",
+      "slug": "incendies"
+    },
     {
       "date": "2026-12-05",
       "title": "Aftersun",
@@ -18843,28 +18892,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 96,
-      "distinctFilms": 82,
+      "entries": 97,
+      "distinctFilms": 83,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-05",
-      "spanDays": 338,
-      "daysActive": 84,
+      "lastEntry": "2026-12-09",
+      "spanDays": 342,
+      "daysActive": 85,
       "multiFilmDays": 10,
       "rewatches": 35,
-      "liked": 68,
-      "rated": 96,
+      "liked": 69,
+      "rated": 97,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 85,
+        "older": 86,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 61,
+        "firstWatches": 62,
         "rewatches": 35
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 96
+        "notReviewed": 97
       },
       "averageRating": 4.1,
       "perDay": 0.28,
@@ -18888,15 +18937,15 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 96,
-          "days": 84
+          "films": 97,
+          "days": 85
         }
       ],
       "perWeekday": [
         16,
         9,
         9,
-        8,
+        9,
         15,
         18,
         21
@@ -18913,7 +18962,7 @@
         7,
         20,
         15,
-        2
+        3
       ],
       "monthSeries": [
         {
@@ -18962,7 +19011,7 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 3
         }
       ],
       "weekSeries": [
@@ -19264,7 +19313,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 1
         },
         {
           "week": 51,
@@ -19316,7 +19365,7 @@
         },
         {
           "rating": 5,
-          "count": 21
+          "count": 22
         }
       ],
       "decades": [
@@ -19365,7 +19414,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 26,
+          "count": 27,
           "averageRating": 4
         },
         {
@@ -19546,47 +19595,47 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 96,
+          "n": 97,
           "kind": "latest",
-          "date": "2026-12-05",
-          "title": "Aftersun",
-          "year": "2022",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+          "date": "2026-12-09",
+          "title": "Incendies",
+          "year": "2010",
+          "rating": 5,
+          "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:868558",
-          "lid": "Arw0",
-          "slug": "aftersun"
+          "filmUid": "film:18627",
+          "lid": "Msm",
+          "slug": "incendies"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 307,
-    "entries": 296,
-    "distinctFilms": 248,
+    "films": 308,
+    "entries": 297,
+    "distinctFilms": 249,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-05",
-    "spanDays": 1216,
-    "daysActive": 176,
+    "lastEntry": "2026-12-09",
+    "spanDays": 1220,
+    "daysActive": 177,
     "multiFilmDays": 24,
     "rewatches": 54,
-    "liked": 175,
-    "rated": 295,
+    "liked": 176,
+    "rated": 296,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 263,
+      "older": 264,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 242,
+      "firstWatches": 243,
       "rewatches": 54
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 296
+      "notReviewed": 297
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19625,15 +19674,15 @@
       },
       {
         "year": 2026,
-        "films": 96,
-        "days": 84
+        "films": 97,
+        "days": 85
       }
     ],
     "perWeekday": [
       38,
       22,
       113,
-      26,
+      27,
       28,
       32,
       37
@@ -19650,7 +19699,7 @@
       8,
       22,
       34,
-      31
+      32
     ],
     "monthSeries": [
       {
@@ -19815,7 +19864,7 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 3
       }
     ],
     "weekSeries": [],
@@ -19854,7 +19903,7 @@
       },
       {
         "rating": 5,
-        "count": 41
+        "count": 42
       }
     ],
     "decades": [
@@ -19909,7 +19958,7 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 85,
+        "count": 86,
         "averageRating": 3.5
       },
       {
@@ -20318,18 +20367,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 296,
+        "n": 297,
         "kind": "latest",
-        "date": "2026-12-05",
-        "title": "Aftersun",
-        "year": "2022",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/aftersun/",
+        "date": "2026-12-09",
+        "title": "Incendies",
+        "year": "2010",
+        "rating": 5,
+        "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:868558",
-        "lid": "Arw0",
-        "slug": "aftersun"
+        "filmUid": "film:18627",
+        "lid": "Msm",
+        "slug": "incendies"
       }
     ]
   }
