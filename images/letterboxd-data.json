@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-11T01:36:35.174Z",
+  "generatedAt": "2026-12-12T01:34:21.440Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12728,8 +12728,23 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-11",
-    "films": []
+    "date": "2026-12-12",
+    "films": [
+      {
+        "date": "2024-12-12",
+        "title": "Triangle",
+        "year": "2009",
+        "rating": 4,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/triangle-2009/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:35307",
+        "lid": "1tQG",
+        "slug": "triangle-2009"
+      }
+    ]
   },
   "recent": [
     {
