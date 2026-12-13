@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-12T01:34:21.440Z",
+  "generatedAt": "2026-12-13T00:12:23.733Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 134,
-    "daysActive": 117,
+    "films": 135,
+    "daysActive": 118,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 40,
-    "liked": 89
+    "rewatches": 41,
+    "liked": 90
   },
   "monthLabels": [
     {
@@ -9819,10 +9819,24 @@
       "date": "2026-12-11",
       "week": 101,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Dune",
+          "year": "2021",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:371378",
+          "lid": "fA7G",
+          "slug": "dune-2021"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/11/"
     },
@@ -12725,28 +12739,91 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/09/"
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Dune",
+          "year": "2021",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:371378",
+          "lid": "fA7G",
+          "slug": "dune-2021"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/11/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "films": [
       {
-        "date": "2024-12-12",
-        "title": "Triangle",
-        "year": "2009",
-        "rating": 4,
-        "rewatch": false,
+        "date": "2024-12-13",
+        "title": "Dune: Part Two",
+        "year": "2024",
+        "rating": 5,
+        "rewatch": true,
         "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/triangle-2009/",
+        "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/2/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:35307",
-        "lid": "1tQG",
-        "slug": "triangle-2009"
+        "filmUid": "film:617443",
+        "lid": "pUfA",
+        "slug": "dune-part-two"
+      },
+      {
+        "date": "2024-12-13",
+        "title": "Dune",
+        "year": "2021",
+        "rating": 4,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/1/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:371378",
+        "lid": "fA7G",
+        "slug": "dune-2021"
+      },
+      {
+        "date": "2023-12-13",
+        "title": "The Prince of Egypt",
+        "year": "1998",
+        "rating": 4.5,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/the-prince-of-egypt/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:46778",
+        "lid": "1XGQ",
+        "slug": "the-prince-of-egypt"
       }
     ]
   },
   "recent": [
+    {
+      "date": "2026-12-11",
+      "title": "Dune",
+      "year": "2021",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:371378",
+      "lid": "fA7G",
+      "slug": "dune-2021"
+    },
     {
       "date": "2026-12-09",
       "title": "Incendies",
@@ -12956,23 +13033,23 @@
       "filmUid": "film:51816",
       "lid": "2aNq",
       "slug": "the-godfather-part-ii"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Punch-Drunk Love",
-      "year": "2002",
-      "rating": 4,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/punch-drunk-love/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:47914",
-      "lid": "20E4",
-      "slug": "punch-drunk-love"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-11",
+      "title": "Dune",
+      "year": "2021",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:371378",
+      "lid": "fA7G",
+      "slug": "dune-2021"
+    },
     {
       "date": "2026-12-09",
       "title": "Incendies",
@@ -18907,33 +18984,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 97,
+      "entries": 98,
       "distinctFilms": 83,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-09",
-      "spanDays": 342,
-      "daysActive": 85,
+      "lastEntry": "2026-12-11",
+      "spanDays": 344,
+      "daysActive": 86,
       "multiFilmDays": 10,
-      "rewatches": 35,
-      "liked": 69,
-      "rated": 97,
+      "rewatches": 36,
+      "liked": 70,
+      "rated": 98,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 86,
+        "older": 87,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 62,
-        "rewatches": 35
+        "rewatches": 36
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 97
+        "notReviewed": 98
       },
       "averageRating": 4.1,
       "perDay": 0.28,
       "perWeek": 2,
-      "perMonth": 8.6,
+      "perMonth": 8.7,
       "streak": {
         "length": 7,
         "startDate": "2026-10-07",
@@ -18952,8 +19029,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 97,
-          "days": 85
+          "films": 98,
+          "days": 86
         }
       ],
       "perWeekday": [
@@ -18962,7 +19039,7 @@
         9,
         9,
         15,
-        18,
+        19,
         21
       ],
       "perMonthOfYear": [
@@ -18977,7 +19054,7 @@
         7,
         20,
         15,
-        3
+        4
       ],
       "monthSeries": [
         {
@@ -19026,7 +19103,7 @@
         },
         {
           "month": "2026-12",
-          "count": 3
+          "count": 4
         }
       ],
       "weekSeries": [
@@ -19328,7 +19405,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 1
+          "count": 2
         },
         {
           "week": 51,
@@ -19376,7 +19453,7 @@
         },
         {
           "rating": 4.5,
-          "count": 27
+          "count": 28
         },
         {
           "rating": 5,
@@ -19435,7 +19512,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 27,
+          "count": 28,
           "averageRating": 4
         }
       ],
@@ -19449,6 +19526,16 @@
           "slug": "dune-part-two",
           "views": 4,
           "averageRating": 5
+        },
+        {
+          "title": "Dune",
+          "year": "2021",
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/2/",
+          "filmUid": "film:371378",
+          "lid": "fA7G",
+          "slug": "dune-2021",
+          "views": 3,
+          "averageRating": 4.5
         },
         {
           "title": "Eyes Wide Shut",
@@ -19479,16 +19566,6 @@
           "slug": "black-swan",
           "views": 2,
           "averageRating": 5
-        },
-        {
-          "title": "Dune",
-          "year": "2021",
-          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/2/",
-          "filmUid": "film:371378",
-          "lid": "fA7G",
-          "slug": "dune-2021",
-          "views": 2,
-          "averageRating": 4.5
         },
         {
           "title": "Marty Supreme",
@@ -19610,18 +19687,18 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 97,
+          "n": 98,
           "kind": "latest",
-          "date": "2026-12-09",
-          "title": "Incendies",
-          "year": "2010",
-          "rating": 5,
-          "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+          "date": "2026-12-11",
+          "title": "Dune",
+          "year": "2021",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:18627",
-          "lid": "Msm",
-          "slug": "incendies"
+          "filmUid": "film:371378",
+          "lid": "fA7G",
+          "slug": "dune-2021"
         }
       ]
     }
@@ -19629,28 +19706,28 @@
   "allTime": {
     "scope": "all",
     "films": 308,
-    "entries": 297,
+    "entries": 298,
     "distinctFilms": 249,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-09",
-    "spanDays": 1220,
-    "daysActive": 177,
+    "lastEntry": "2026-12-11",
+    "spanDays": 1222,
+    "daysActive": 178,
     "multiFilmDays": 24,
-    "rewatches": 54,
-    "liked": 176,
-    "rated": 296,
+    "rewatches": 55,
+    "liked": 177,
+    "rated": 297,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 264,
+      "older": 265,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 243,
-      "rewatches": 54
+      "rewatches": 55
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 297
+      "notReviewed": 298
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19689,8 +19766,8 @@
       },
       {
         "year": 2026,
-        "films": 97,
-        "days": 85
+        "films": 98,
+        "days": 86
       }
     ],
     "perWeekday": [
@@ -19699,7 +19776,7 @@
       113,
       27,
       28,
-      32,
+      33,
       37
     ],
     "perMonthOfYear": [
@@ -19714,7 +19791,7 @@
       8,
       22,
       34,
-      32
+      33
     ],
     "monthSeries": [
       {
@@ -19879,7 +19956,7 @@
       },
       {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       }
     ],
     "weekSeries": [],
@@ -19914,7 +19991,7 @@
       },
       {
         "rating": 4.5,
-        "count": 66
+        "count": 67
       },
       {
         "rating": 5,
@@ -19979,7 +20056,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 72,
+        "count": 73,
         "averageRating": 3.5
       }
     ],
@@ -20001,7 +20078,7 @@
         "filmUid": "film:371378",
         "lid": "fA7G",
         "slug": "dune-2021",
-        "views": 4,
+        "views": 5,
         "averageRating": 4.5
       },
       {
@@ -20382,18 +20459,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 297,
+        "n": 298,
         "kind": "latest",
-        "date": "2026-12-09",
-        "title": "Incendies",
-        "year": "2010",
-        "rating": 5,
-        "url": "https://letterboxd.com/kennypickettfan/film/incendies/",
+        "date": "2026-12-11",
+        "title": "Dune",
+        "year": "2021",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:18627",
-        "lid": "Msm",
-        "slug": "incendies"
+        "filmUid": "film:371378",
+        "lid": "fA7G",
+        "slug": "dune-2021"
       }
     ]
   }
