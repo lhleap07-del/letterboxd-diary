@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-13T23:51:29.875Z",
+  "generatedAt": "2026-12-15T05:15:08.990Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 135,
-    "daysActive": 118,
+    "films": 136,
+    "daysActive": 119,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 41,
-    "liked": 90
+    "rewatches": 42,
+    "liked": 91
   },
   "monthLabels": [
     {
@@ -9855,10 +9855,24 @@
       "date": "2026-12-13",
       "week": 102,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "rating": 5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:617443",
+          "lid": "pUfA",
+          "slug": "dune-part-two"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/13/"
     },
@@ -12760,56 +12774,48 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/11/"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "rating": 5,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:617443",
+          "lid": "pUfA",
+          "slug": "dune-part-two"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/13/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-13",
-    "films": [
-      {
-        "date": "2024-12-13",
-        "title": "Dune: Part Two",
-        "year": "2024",
-        "rating": 5,
-        "rewatch": true,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/2/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:617443",
-        "lid": "pUfA",
-        "slug": "dune-part-two"
-      },
-      {
-        "date": "2024-12-13",
-        "title": "Dune",
-        "year": "2021",
-        "rating": 4,
-        "rewatch": true,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/1/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:371378",
-        "lid": "fA7G",
-        "slug": "dune-2021"
-      },
-      {
-        "date": "2023-12-13",
-        "title": "The Prince of Egypt",
-        "year": "1998",
-        "rating": 4.5,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/the-prince-of-egypt/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:46778",
-        "lid": "1XGQ",
-        "slug": "the-prince-of-egypt"
-      }
-    ]
+    "date": "2026-12-15",
+    "films": []
   },
   "recent": [
+    {
+      "date": "2026-12-13",
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "rating": 5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:617443",
+      "lid": "pUfA",
+      "slug": "dune-part-two"
+    },
     {
       "date": "2026-12-11",
       "title": "Dune",
@@ -13019,23 +13025,23 @@
       "filmUid": "film:171384",
       "lid": "7bQA",
       "slug": "whiplash-2014"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "The Godfather Part II",
-      "year": "1974",
-      "rating": 5,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/the-godfather-part-ii/2/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:51816",
-      "lid": "2aNq",
-      "slug": "the-godfather-part-ii"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-13",
+      "title": "Dune: Part Two",
+      "year": "2024",
+      "rating": 5,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:617443",
+      "lid": "pUfA",
+      "slug": "dune-part-two"
+    },
     {
       "date": "2026-12-11",
       "title": "Dune",
@@ -18984,31 +18990,31 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 98,
+      "entries": 99,
       "distinctFilms": 83,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-11",
-      "spanDays": 344,
-      "daysActive": 86,
+      "lastEntry": "2026-12-13",
+      "spanDays": 346,
+      "daysActive": 87,
       "multiFilmDays": 10,
-      "rewatches": 36,
-      "liked": 70,
-      "rated": 98,
+      "rewatches": 37,
+      "liked": 71,
+      "rated": 99,
       "releaseBreakdown": {
         "sameYear": 11,
-        "older": 87,
+        "older": 88,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 62,
-        "rewatches": 36
+        "rewatches": 37
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 98
+        "notReviewed": 99
       },
       "averageRating": 4.1,
-      "perDay": 0.28,
+      "perDay": 0.29,
       "perWeek": 2,
       "perMonth": 8.7,
       "streak": {
@@ -19029,12 +19035,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 98,
-          "days": 86
+          "films": 99,
+          "days": 87
         }
       ],
       "perWeekday": [
-        16,
+        17,
         9,
         9,
         9,
@@ -19054,7 +19060,7 @@
         7,
         20,
         15,
-        4
+        5
       ],
       "monthSeries": [
         {
@@ -19103,7 +19109,7 @@
         },
         {
           "month": "2026-12",
-          "count": 4
+          "count": 5
         }
       ],
       "weekSeries": [
@@ -19405,7 +19411,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 2
+          "count": 3
         },
         {
           "week": 51,
@@ -19457,7 +19463,7 @@
         },
         {
           "rating": 5,
-          "count": 22
+          "count": 23
         }
       ],
       "decades": [
@@ -19512,7 +19518,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 28,
+          "count": 29,
           "averageRating": 4
         }
       ],
@@ -19524,7 +19530,7 @@
           "filmUid": "film:617443",
           "lid": "pUfA",
           "slug": "dune-part-two",
-          "views": 4,
+          "views": 5,
           "averageRating": 5
         },
         {
@@ -19687,18 +19693,18 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 98,
+          "n": 99,
           "kind": "latest",
-          "date": "2026-12-11",
-          "title": "Dune",
-          "year": "2021",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+          "date": "2026-12-13",
+          "title": "Dune: Part Two",
+          "year": "2024",
+          "rating": 5,
+          "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:371378",
-          "lid": "fA7G",
-          "slug": "dune-2021"
+          "filmUid": "film:617443",
+          "lid": "pUfA",
+          "slug": "dune-part-two"
         }
       ]
     }
@@ -19706,28 +19712,28 @@
   "allTime": {
     "scope": "all",
     "films": 308,
-    "entries": 298,
+    "entries": 299,
     "distinctFilms": 249,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-11",
-    "spanDays": 1222,
-    "daysActive": 178,
+    "lastEntry": "2026-12-13",
+    "spanDays": 1224,
+    "daysActive": 179,
     "multiFilmDays": 24,
-    "rewatches": 55,
-    "liked": 177,
-    "rated": 297,
+    "rewatches": 56,
+    "liked": 178,
+    "rated": 298,
     "releaseBreakdown": {
       "sameYear": 33,
-      "older": 265,
+      "older": 266,
       "other": 0
     },
     "watchBreakdown": {
       "firstWatches": 243,
-      "rewatches": 55
+      "rewatches": 56
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 298
+      "notReviewed": 299
     },
     "averageRating": 3.8,
     "perDay": 0.24,
@@ -19766,12 +19772,12 @@
       },
       {
         "year": 2026,
-        "films": 98,
-        "days": 86
+        "films": 99,
+        "days": 87
       }
     ],
     "perWeekday": [
-      38,
+      39,
       22,
       113,
       27,
@@ -19791,7 +19797,7 @@
       8,
       22,
       34,
-      33
+      34
     ],
     "monthSeries": [
       {
@@ -19956,7 +19962,7 @@
       },
       {
         "month": "2026-12",
-        "count": 4
+        "count": 5
       }
     ],
     "weekSeries": [],
@@ -19995,7 +20001,7 @@
       },
       {
         "rating": 5,
-        "count": 42
+        "count": 43
       }
     ],
     "decades": [
@@ -20056,7 +20062,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 73,
+        "count": 74,
         "averageRating": 3.5
       }
     ],
@@ -20068,7 +20074,7 @@
         "filmUid": "film:617443",
         "lid": "pUfA",
         "slug": "dune-part-two",
-        "views": 8,
+        "views": 9,
         "averageRating": 5
       },
       {
@@ -20459,18 +20465,18 @@
         "slug": "spider-man-homecoming"
       },
       {
-        "n": 298,
+        "n": 299,
         "kind": "latest",
-        "date": "2026-12-11",
-        "title": "Dune",
-        "year": "2021",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/dune-2021/4/",
+        "date": "2026-12-13",
+        "title": "Dune: Part Two",
+        "year": "2024",
+        "rating": 5,
+        "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:371378",
-        "lid": "fA7G",
-        "slug": "dune-2021"
+        "filmUid": "film:617443",
+        "lid": "pUfA",
+        "slug": "dune-part-two"
       }
     ]
   }
