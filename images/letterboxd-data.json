@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-15T05:15:08.990Z",
+  "generatedAt": "2026-12-16T03:45:40.316Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 136,
-    "daysActive": 119,
+    "films": 138,
+    "daysActive": 120,
     "streak": 7,
     "streakFilms": 9,
-    "rewatches": 42,
-    "liked": 91
+    "rewatches": 43,
+    "liked": 92
   },
   "monthLabels": [
     {
@@ -9891,10 +9891,37 @@
       "date": "2026-12-15",
       "week": 102,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 2,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
+        },
+        {
+          "title": "This Is Christmas",
+          "year": "2022",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:927767",
+          "lid": "CVxQ",
+          "slug": "this-is-christmas-2022"
+        }
+      ],
+      "level": 3,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/15/"
     },
@@ -12795,13 +12822,90 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/13/"
+    },
+    {
+      "date": "2026-12-15",
+      "count": 2,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 4,
+          "rewatch": true,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
+        },
+        {
+          "title": "This Is Christmas",
+          "year": "2022",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:927767",
+          "lid": "CVxQ",
+          "slug": "this-is-christmas-2022"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/15/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-15",
-    "films": []
+    "date": "2026-12-16",
+    "films": [
+      {
+        "date": "2023-12-16",
+        "title": "Signs",
+        "year": "2002",
+        "rating": 5,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/signs/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:50152",
+        "lid": "26t2",
+        "slug": "signs"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-15",
+      "title": "Primetime",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1262019",
+      "lid": "QX5s",
+      "slug": "primetime-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "This Is Christmas",
+      "year": "2022",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:927767",
+      "lid": "CVxQ",
+      "slug": "this-is-christmas-2022"
+    },
     {
       "date": "2026-12-13",
       "title": "Dune: Part Two",
@@ -12997,37 +13101,37 @@
       "filmUid": "film:52512",
       "lid": "2cBG",
       "slug": "the-master-2012"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Nightcrawler",
-      "year": "2014",
-      "rating": 4.5,
-      "rewatch": false,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/nightcrawler/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:169907",
-      "lid": "780m",
-      "slug": "nightcrawler"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "Whiplash",
-      "year": "2014",
-      "rating": 5,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/whiplash-2014/2/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:171384",
-      "lid": "7bQA",
-      "slug": "whiplash-2014"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-15",
+      "title": "Primetime",
+      "year": "2026",
+      "rating": 4,
+      "rewatch": true,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1262019",
+      "lid": "QX5s",
+      "slug": "primetime-2026"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "This Is Christmas",
+      "year": "2022",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:927767",
+      "lid": "CVxQ",
+      "slug": "this-is-christmas-2022"
+    },
     {
       "date": "2026-12-13",
       "title": "Dune: Part Two",
@@ -18990,33 +19094,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 99,
-      "distinctFilms": 83,
+      "entries": 101,
+      "distinctFilms": 84,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-13",
-      "spanDays": 346,
-      "daysActive": 87,
-      "multiFilmDays": 10,
-      "rewatches": 37,
-      "liked": 71,
-      "rated": 99,
+      "lastEntry": "2026-12-15",
+      "spanDays": 348,
+      "daysActive": 88,
+      "multiFilmDays": 11,
+      "rewatches": 38,
+      "liked": 72,
+      "rated": 101,
       "releaseBreakdown": {
-        "sameYear": 11,
-        "older": 88,
+        "sameYear": 12,
+        "older": 89,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 62,
-        "rewatches": 37
+        "firstWatches": 63,
+        "rewatches": 38
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 99
+        "notReviewed": 101
       },
       "averageRating": 4.1,
       "perDay": 0.29,
       "perWeek": 2,
-      "perMonth": 8.7,
+      "perMonth": 8.8,
       "streak": {
         "length": 7,
         "startDate": "2026-10-07",
@@ -19035,14 +19139,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 99,
-          "days": 87
+          "films": 101,
+          "days": 88
         }
       ],
       "perWeekday": [
         17,
         9,
-        9,
+        11,
         9,
         15,
         19,
@@ -19060,7 +19164,7 @@
         7,
         20,
         15,
-        5
+        7
       ],
       "monthSeries": [
         {
@@ -19109,7 +19213,7 @@
         },
         {
           "month": "2026-12",
-          "count": 5
+          "count": 7
         }
       ],
       "weekSeries": [
@@ -19417,7 +19521,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 0
+          "count": 2
         },
         {
           "week": 52,
@@ -19443,7 +19547,7 @@
         },
         {
           "rating": 2.5,
-          "count": 2
+          "count": 3
         },
         {
           "rating": 3,
@@ -19455,7 +19559,7 @@
         },
         {
           "rating": 4,
-          "count": 23
+          "count": 24
         },
         {
           "rating": 4.5,
@@ -19518,7 +19622,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 29,
+          "count": 31,
           "averageRating": 4
         }
       ],
@@ -19592,6 +19696,16 @@
           "slug": "oppenheimer-2023",
           "views": 2,
           "averageRating": 5
+        },
+        {
+          "title": "Primetime",
+          "year": "2026",
+          "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/",
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026",
+          "views": 2,
+          "averageRating": 4.5
         },
         {
           "title": "The Godfather Part II",
@@ -19693,52 +19807,66 @@
           "slug": "you-can-see-everything"
         },
         {
-          "n": 99,
-          "kind": "latest",
-          "date": "2026-12-13",
-          "title": "Dune: Part Two",
-          "year": "2024",
-          "rating": 5,
-          "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+          "n": 100,
+          "kind": "step",
+          "date": "2026-12-15",
+          "title": "Primetime",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:617443",
-          "lid": "pUfA",
-          "slug": "dune-part-two"
+          "filmUid": "film:1262019",
+          "lid": "QX5s",
+          "slug": "primetime-2026"
+        },
+        {
+          "n": 101,
+          "kind": "latest",
+          "date": "2026-12-15",
+          "title": "This Is Christmas",
+          "year": "2022",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:927767",
+          "lid": "CVxQ",
+          "slug": "this-is-christmas-2022"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 308,
-    "entries": 299,
-    "distinctFilms": 249,
+    "films": 309,
+    "entries": 301,
+    "distinctFilms": 250,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-13",
-    "spanDays": 1224,
-    "daysActive": 179,
-    "multiFilmDays": 24,
-    "rewatches": 56,
-    "liked": 178,
-    "rated": 298,
+    "lastEntry": "2026-12-15",
+    "spanDays": 1226,
+    "daysActive": 180,
+    "multiFilmDays": 25,
+    "rewatches": 57,
+    "liked": 179,
+    "rated": 300,
     "releaseBreakdown": {
-      "sameYear": 33,
-      "older": 266,
+      "sameYear": 34,
+      "older": 267,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 243,
-      "rewatches": 56
+      "firstWatches": 244,
+      "rewatches": 57
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 299
+      "notReviewed": 301
     },
     "averageRating": 3.8,
-    "perDay": 0.24,
+    "perDay": 0.25,
     "perWeek": 1.7,
-    "perMonth": 7.4,
+    "perMonth": 7.5,
     "streak": {
       "length": 7,
       "startDate": "2026-10-07",
@@ -19772,14 +19900,14 @@
       },
       {
         "year": 2026,
-        "films": 99,
-        "days": 87
+        "films": 101,
+        "days": 88
       }
     ],
     "perWeekday": [
       39,
       22,
-      113,
+      115,
       27,
       28,
       33,
@@ -19797,7 +19925,7 @@
       8,
       22,
       34,
-      34
+      36
     ],
     "monthSeries": [
       {
@@ -19962,7 +20090,7 @@
       },
       {
         "month": "2026-12",
-        "count": 5
+        "count": 7
       }
     ],
     "weekSeries": [],
@@ -19981,7 +20109,7 @@
       },
       {
         "rating": 2.5,
-        "count": 15
+        "count": 16
       },
       {
         "rating": 3,
@@ -19993,7 +20121,7 @@
       },
       {
         "rating": 4,
-        "count": 79
+        "count": 80
       },
       {
         "rating": 4.5,
@@ -20062,7 +20190,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 74,
+        "count": 76,
         "averageRating": 3.5
       }
     ],
@@ -20268,6 +20396,16 @@
         "averageRating": 4
       },
       {
+        "title": "Primetime",
+        "year": "2026",
+        "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/",
+        "filmUid": "film:1262019",
+        "lid": "QX5s",
+        "slug": "primetime-2026",
+        "views": 2,
+        "averageRating": 4.5
+      },
+      {
         "title": "Ran",
         "year": "1985",
         "url": "https://letterboxd.com/kennypickettfan/film/ran/",
@@ -20378,7 +20516,7 @@
         "averageRating": 4
       }
     ],
-    "milestoneStep": 50,
+    "milestoneStep": 100,
     "milestones": [
       {
         "n": 1,
@@ -20395,20 +20533,6 @@
         "slug": "home-alone-2-lost-in-new-york"
       },
       {
-        "n": 50,
-        "kind": "step",
-        "date": "2023-08-08",
-        "title": "Star Wars: The Rise of Skywalker",
-        "year": "2019",
-        "rating": 0.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/star-wars-the-rise-of-skywalker/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:131984",
-        "lid": "5xlK",
-        "slug": "star-wars-the-rise-of-skywalker"
-      },
-      {
         "n": 100,
         "kind": "step",
         "date": "2023-11-19",
@@ -20421,20 +20545,6 @@
         "filmUid": "film:237177",
         "lid": "9X0m",
         "slug": "the-witch-2015"
-      },
-      {
-        "n": 150,
-        "kind": "step",
-        "date": "2024-11-08",
-        "title": "Casino",
-        "year": "1995",
-        "rating": 4,
-        "url": "https://letterboxd.com/kennypickettfan/film/casino/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:51593",
-        "lid": "2ads",
-        "slug": "casino"
       },
       {
         "n": 200,
@@ -20451,32 +20561,32 @@
         "slug": "rounders"
       },
       {
-        "n": 250,
+        "n": 300,
         "kind": "step",
-        "date": "2026-08-10",
-        "title": "Spider-Man: Homecoming",
-        "year": "2017",
-        "rating": 3,
-        "url": "https://letterboxd.com/kennypickettfan/film/spider-man-homecoming/",
+        "date": "2026-12-15",
+        "title": "Primetime",
+        "year": "2026",
+        "rating": 4,
+        "url": "https://letterboxd.com/kennypickettfan/film/primetime-2026/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:242710",
-        "lid": "aboM",
-        "slug": "spider-man-homecoming"
+        "filmUid": "film:1262019",
+        "lid": "QX5s",
+        "slug": "primetime-2026"
       },
       {
-        "n": 299,
+        "n": 301,
         "kind": "latest",
-        "date": "2026-12-13",
-        "title": "Dune: Part Two",
-        "year": "2024",
-        "rating": 5,
-        "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/8/",
+        "date": "2026-12-15",
+        "title": "This Is Christmas",
+        "year": "2022",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:617443",
-        "lid": "pUfA",
-        "slug": "dune-part-two"
+        "filmUid": "film:927767",
+        "lid": "CVxQ",
+        "slug": "this-is-christmas-2022"
       }
     ]
   }
