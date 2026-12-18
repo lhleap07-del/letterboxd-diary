@@ -92,7 +92,7 @@
         <tspan fill="#656d76">@kennypickettfan</tspan>
       </a>
       <tspan dx="5" fill="#656d76">•</tspan>
-      <tspan dx="5" fill="#1f2328">309</tspan>
+      <tspan dx="5" fill="#1f2328">310</tspan>
       <tspan fill="#656d76"> Films</tspan>
       <tspan dx="5" fill="#656d76">•</tspan>
       <tspan dx="5" fill="#1f2328">3</tspan>
@@ -123,8 +123,8 @@
         <text x="75" y="62" font-size="8" fill="#1f2328" text-anchor="middle">4</text>
         <rect x="67" y="65" width="16" height="5" rx="2" fill="#30a14e"/>
         <text x="75" y="84" font-size="7" fill="#1f2328" text-anchor="middle">1960s</text>
-        <text x="101" y="58" font-size="8" fill="#1f2328" text-anchor="middle">7</text>
-        <rect x="93" y="61" width="16" height="9" rx="2" fill="#30a14e"/>
+        <text x="101" y="57" font-size="8" fill="#1f2328" text-anchor="middle">8</text>
+        <rect x="93" y="60" width="16" height="10" rx="2" fill="#30a14e"/>
         <text x="101" y="84" font-size="7" fill="#1f2328" text-anchor="middle">1970s</text>
         <text x="127" y="55" font-size="8" fill="#1f2328" text-anchor="middle">9</text>
         <rect x="119" y="58" width="16" height="12" rx="2" fill="#30a14e"/>
@@ -146,7 +146,7 @@
 
     <!-- Movies with rating distribution tooltip -->
     <g class="movies-group" transform="translate(60, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#656d76">101 Movies</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#656d76">102 Movies</text>
       <g class="movies-tooltip" transform="translate(-30, -116)">
         <rect x="0" y="0" width="260" height="108" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
         <text x="130" y="15" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle">Rating Distribution</text>
@@ -156,8 +156,8 @@
         <text x="46" y="67" font-size="8" fill="#1f2328" text-anchor="middle"></text>
         <rect x="39" y="70" width="14" height="1" rx="2" fill="#9be9a8"/>
         <text x="46" y="84" font-size="7" fill="#1f2328" text-anchor="middle">1</text>
-        <text x="70" y="64" font-size="8" fill="#1f2328" text-anchor="middle">2</text>
-        <rect x="63" y="67" width="14" height="3" rx="2" fill="#40c463"/>
+        <text x="70" y="63" font-size="8" fill="#1f2328" text-anchor="middle">3</text>
+        <rect x="63" y="66" width="14" height="4" rx="2" fill="#40c463"/>
         <text x="70" y="84" font-size="7" fill="#1f2328" text-anchor="middle">1.5</text>
         <text x="94" y="64" font-size="8" fill="#1f2328" text-anchor="middle">2</text>
         <rect x="87" y="67" width="14" height="3" rx="2" fill="#40c463"/>
@@ -181,13 +181,13 @@
         <rect x="231" y="37" width="14" height="33" rx="2" fill="#216e39"/>
         <text x="238" y="84" font-size="7" fill="#1f2328" text-anchor="middle">5</text>
         <line x1="12" y1="90" x2="248" y2="90" stroke="#d1d9e0" stroke-width="1"/>
-        <text x="130" y="102" font-size="10" font-weight="500" fill="#656d76" text-anchor="middle">Ø 4.1★ · 101 rated · ↻ 38 · ♥ 72</text>
+        <text x="130" y="102" font-size="10" font-weight="500" fill="#656d76" text-anchor="middle">Ø 4.1★ · 102 rated · ↻ 38 · ♥ 72</text>
       </g>
     </g>
 
     <!-- Days Active with hover tooltip -->
     <g class="days-active-group" transform="translate(170, 5)">
-      <text x="0" y="15" font-size="14" font-weight="500" fill="#656d76">88 Days Active</text>
+      <text x="0" y="15" font-size="14" font-weight="500" fill="#656d76">89 Days Active</text>
       <g class="days-active-tooltip" transform="translate(-20, -115)">
         <rect x="0" y="0" width="200" height="105" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
         <text x="100" y="18" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle">Weekly Distribution</text>
@@ -204,8 +204,8 @@
         <text x="99" y="58" font-size="9" fill="#1f2328" text-anchor="middle">9</text>
         <rect x="92" y="61" width="14" height="19" rx="2" fill="#30a14e"/>
         <text x="99" y="100" font-size="9" fill="#1f2328" text-anchor="middle">W</text>
-        <text x="123" y="45" font-size="9" fill="#1f2328" text-anchor="middle">15</text>
-        <rect x="116" y="48" width="14" height="32" rx="2" fill="#30a14e"/>
+        <text x="123" y="43" font-size="9" fill="#1f2328" text-anchor="middle">16</text>
+        <rect x="116" y="46" width="14" height="34" rx="2" fill="#30a14e"/>
         <text x="123" y="100" font-size="9" fill="#1f2328" text-anchor="middle">T</text>
         <text x="147" y="36" font-size="9" fill="#1f2328" text-anchor="middle">19</text>
         <rect x="140" y="39" width="14" height="41" rx="2" fill="#30a14e"/>
@@ -1474,7 +1474,25 @@
       </a>
     </g>
     <rect class="cell" x="833" y="68" width="14" height="14" rx="2" fill="#ebedf0" style="animation-delay:559ms"/>
-    <rect class="cell" x="850" y="68" width="14" height="14" rx="2" fill="#ebedf0" style="animation-delay:570ms"/>
+    <g class="cell-group">
+      <a href="https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/17/">
+        <rect class="cell"
+          x="850"
+          y="68"
+          width="14"
+          height="14"
+          rx="2"
+          fill="#40c463" style="animation-delay:570ms"
+        />
+        <g class="tooltip-group" transform="translate(699, 4)">
+          <rect x="0" y="0" width="240" height="56" rx="6" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+          <text font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" fill="#1f2328">
+            <tspan x="10" dy="22" font-weight="600">Thu, 17. Dec 2026: 1 movie watched</tspan>
+            <tspan x="10" dy="18">• Stalker (1979) - 1.5★</tspan>
+          </text>
+        </g>
+      </a>
+    </g>
     <rect class="cell" x="867" y="68" width="14" height="14" rx="2" fill="#ebedf0" style="animation-delay:581ms"/>
     <rect class="cell" x="884" y="68" width="14" height="14" rx="2" fill="#ebedf0" style="animation-delay:592ms"/>
     <g class="cell-group">

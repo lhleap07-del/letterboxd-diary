@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-17T15:08:02.277Z",
+  "generatedAt": "2026-12-18T15:03:24.816Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 138,
-    "daysActive": 120,
+    "films": 139,
+    "daysActive": 121,
     "streak": 7,
     "streakFilms": 9,
     "rewatches": 43,
@@ -9940,10 +9940,24 @@
       "date": "2026-12-17",
       "week": 102,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 1.5,
+      "films": [
+        {
+          "title": "Stalker",
+          "year": "1979",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:51062",
+          "lid": "28PO",
+          "slug": "stalker"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/17/"
     },
@@ -12856,13 +12870,63 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/15/"
+    },
+    {
+      "date": "2026-12-17",
+      "count": 1,
+      "ratingAvg": 1.5,
+      "films": [
+        {
+          "title": "Stalker",
+          "year": "1979",
+          "rating": 1.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:51062",
+          "lid": "28PO",
+          "slug": "stalker"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/17/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-17",
-    "films": []
+    "date": "2026-12-18",
+    "films": [
+      {
+        "date": "2023-12-18",
+        "title": "First Reformed",
+        "year": "2017",
+        "rating": 4.5,
+        "rewatch": false,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/first-reformed/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:390610",
+        "lid": "go9C",
+        "slug": "first-reformed"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "Stalker",
+      "year": "1979",
+      "rating": 1.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:51062",
+      "lid": "28PO",
+      "slug": "stalker"
+    },
     {
       "date": "2026-12-15",
       "title": "Primetime",
@@ -13072,23 +13136,23 @@
       "filmUid": "film:617443",
       "lid": "pUfA",
       "slug": "dune-part-two"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "The Master",
-      "year": "2012",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/kennypickettfan/film/the-master-2012/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:52512",
-      "lid": "2cBG",
-      "slug": "the-master-2012"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-17",
+      "title": "Stalker",
+      "year": "1979",
+      "rating": 1.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:51062",
+      "lid": "28PO",
+      "slug": "stalker"
+    },
     {
       "date": "2026-12-15",
       "title": "Primetime",
@@ -19079,33 +19143,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 101,
-      "distinctFilms": 84,
+      "entries": 102,
+      "distinctFilms": 85,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-15",
-      "spanDays": 348,
-      "daysActive": 88,
+      "lastEntry": "2026-12-17",
+      "spanDays": 350,
+      "daysActive": 89,
       "multiFilmDays": 11,
       "rewatches": 38,
       "liked": 72,
-      "rated": 101,
+      "rated": 102,
       "releaseBreakdown": {
         "sameYear": 12,
-        "older": 89,
+        "older": 90,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 63,
+        "firstWatches": 64,
         "rewatches": 38
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 101
+        "notReviewed": 102
       },
       "averageRating": 4.1,
       "perDay": 0.29,
       "perWeek": 2,
-      "perMonth": 8.8,
+      "perMonth": 8.9,
       "streak": {
         "length": 7,
         "startDate": "2026-10-07",
@@ -19124,8 +19188,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 101,
-          "days": 88
+          "films": 102,
+          "days": 89
         }
       ],
       "perWeekday": [
@@ -19133,7 +19197,7 @@
         9,
         11,
         9,
-        15,
+        16,
         19,
         21
       ],
@@ -19149,7 +19213,7 @@
         7,
         20,
         15,
-        7
+        8
       ],
       "monthSeries": [
         {
@@ -19198,7 +19262,7 @@
         },
         {
           "month": "2026-12",
-          "count": 7
+          "count": 8
         }
       ],
       "weekSeries": [
@@ -19506,7 +19570,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 2
+          "count": 3
         },
         {
           "week": 52,
@@ -19524,7 +19588,7 @@
       "ratings": [
         {
           "rating": 1.5,
-          "count": 2
+          "count": 3
         },
         {
           "rating": 2,
@@ -19577,7 +19641,7 @@
         {
           "decade": 1970,
           "label": "1970s",
-          "count": 7,
+          "count": 8,
           "averageRating": 4.5
         },
         {
@@ -19806,47 +19870,47 @@
           "slug": "primetime-2026"
         },
         {
-          "n": 101,
+          "n": 102,
           "kind": "latest",
-          "date": "2026-12-15",
-          "title": "This Is Christmas",
-          "year": "2022",
-          "rating": 2.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+          "date": "2026-12-17",
+          "title": "Stalker",
+          "year": "1979",
+          "rating": 1.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:927767",
-          "lid": "CVxQ",
-          "slug": "this-is-christmas-2022"
+          "filmUid": "film:51062",
+          "lid": "28PO",
+          "slug": "stalker"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 309,
-    "entries": 301,
-    "distinctFilms": 250,
+    "films": 310,
+    "entries": 302,
+    "distinctFilms": 251,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-15",
-    "spanDays": 1226,
-    "daysActive": 180,
+    "lastEntry": "2026-12-17",
+    "spanDays": 1228,
+    "daysActive": 181,
     "multiFilmDays": 25,
     "rewatches": 57,
     "liked": 179,
-    "rated": 300,
+    "rated": 301,
     "releaseBreakdown": {
       "sameYear": 34,
-      "older": 267,
+      "older": 268,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 244,
+      "firstWatches": 245,
       "rewatches": 57
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 301
+      "notReviewed": 302
     },
     "averageRating": 3.8,
     "perDay": 0.25,
@@ -19885,8 +19949,8 @@
       },
       {
         "year": 2026,
-        "films": 101,
-        "days": 88
+        "films": 102,
+        "days": 89
       }
     ],
     "perWeekday": [
@@ -19894,7 +19958,7 @@
       22,
       115,
       27,
-      28,
+      29,
       33,
       37
     ],
@@ -19910,7 +19974,7 @@
       8,
       22,
       34,
-      36
+      37
     ],
     "monthSeries": [
       {
@@ -20075,7 +20139,7 @@
       },
       {
         "month": "2026-12",
-        "count": 7
+        "count": 8
       }
     ],
     "weekSeries": [],
@@ -20086,7 +20150,7 @@
       },
       {
         "rating": 1.5,
-        "count": 7
+        "count": 8
       },
       {
         "rating": 2,
@@ -20145,8 +20209,8 @@
       {
         "decade": 1970,
         "label": "1970s",
-        "count": 18,
-        "averageRating": 4.5
+        "count": 19,
+        "averageRating": 4
       },
       {
         "decade": 1980,
@@ -20560,18 +20624,18 @@
         "slug": "primetime-2026"
       },
       {
-        "n": 301,
+        "n": 302,
         "kind": "latest",
-        "date": "2026-12-15",
-        "title": "This Is Christmas",
-        "year": "2022",
-        "rating": 2.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/this-is-christmas-2022/",
+        "date": "2026-12-17",
+        "title": "Stalker",
+        "year": "1979",
+        "rating": 1.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:927767",
-        "lid": "CVxQ",
-        "slug": "this-is-christmas-2022"
+        "filmUid": "film:51062",
+        "lid": "28PO",
+        "slug": "stalker"
       }
     ]
   }
