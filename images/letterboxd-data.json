@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-18T15:03:24.816Z",
+  "generatedAt": "2026-12-19T14:15:24.099Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -12894,23 +12894,8 @@
     }
   ],
   "onThisDay": {
-    "date": "2026-12-18",
-    "films": [
-      {
-        "date": "2023-12-18",
-        "title": "First Reformed",
-        "year": "2017",
-        "rating": 4.5,
-        "rewatch": false,
-        "liked": true,
-        "url": "https://letterboxd.com/kennypickettfan/film/first-reformed/",
-        "reviewed": false,
-        "reviewUrl": null,
-        "filmUid": "film:390610",
-        "lid": "go9C",
-        "slug": "first-reformed"
-      }
-    ]
+    "date": "2026-12-19",
+    "films": []
   },
   "recent": [
     {
