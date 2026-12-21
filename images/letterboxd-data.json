@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-20T14:35:54.317Z",
+  "generatedAt": "2026-12-21T17:57:13.064Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,12 +18,12 @@
     "maxCount": 3
   },
   "stats": {
-    "films": 139,
-    "daysActive": 121,
+    "films": 140,
+    "daysActive": 122,
     "streak": 7,
     "streakFilms": 9,
     "rewatches": 43,
-    "liked": 92
+    "liked": 93
   },
   "monthLabels": [
     {
@@ -9987,10 +9987,24 @@
       "date": "2026-12-20",
       "week": 103,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "The Piano Teacher",
+          "year": "2001",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:50791",
+          "lid": "2886",
+          "slug": "the-piano-teacher"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/20/"
     },
@@ -12891,13 +12905,63 @@
         }
       ],
       "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/17/"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "The Piano Teacher",
+          "year": "2001",
+          "rating": 4.5,
+          "rewatch": false,
+          "liked": true,
+          "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:50791",
+          "lid": "2886",
+          "slug": "the-piano-teacher"
+        }
+      ],
+      "url": "https://letterboxd.com/kennypickettfan/diary/films/for/2026/12/20/"
     }
   ],
   "onThisDay": {
-    "date": "2026-12-20",
-    "films": []
+    "date": "2026-12-21",
+    "films": [
+      {
+        "date": "2023-12-21",
+        "title": "2001: A Space Odyssey",
+        "year": "1968",
+        "rating": 5,
+        "rewatch": true,
+        "liked": true,
+        "url": "https://letterboxd.com/kennypickettfan/film/2001-a-space-odyssey/",
+        "reviewed": false,
+        "reviewUrl": null,
+        "filmUid": "film:51987",
+        "lid": "2bf0",
+        "slug": "2001-a-space-odyssey"
+      }
+    ]
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "title": "The Piano Teacher",
+      "year": "2001",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:50791",
+      "lid": "2886",
+      "slug": "the-piano-teacher"
+    },
     {
       "date": "2026-12-17",
       "title": "Stalker",
@@ -13107,23 +13171,23 @@
       "filmUid": "film:1170228",
       "lid": "N6is",
       "slug": "i-play-rocky"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Dune: Part Two",
-      "year": "2024",
-      "rating": 5,
-      "rewatch": true,
-      "liked": true,
-      "url": "https://letterboxd.com/kennypickettfan/film/dune-part-two/7/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:617443",
-      "lid": "pUfA",
-      "slug": "dune-part-two"
     }
   ],
   "diary": [
+    {
+      "date": "2026-12-20",
+      "title": "The Piano Teacher",
+      "year": "2001",
+      "rating": 4.5,
+      "rewatch": false,
+      "liked": true,
+      "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:50791",
+      "lid": "2886",
+      "slug": "the-piano-teacher"
+    },
     {
       "date": "2026-12-17",
       "title": "Stalker",
@@ -19128,28 +19192,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 102,
-      "distinctFilms": 85,
+      "entries": 103,
+      "distinctFilms": 86,
       "firstEntry": "2026-01-02",
-      "lastEntry": "2026-12-17",
-      "spanDays": 350,
-      "daysActive": 89,
+      "lastEntry": "2026-12-20",
+      "spanDays": 353,
+      "daysActive": 90,
       "multiFilmDays": 11,
       "rewatches": 38,
-      "liked": 72,
-      "rated": 102,
+      "liked": 73,
+      "rated": 103,
       "releaseBreakdown": {
         "sameYear": 12,
-        "older": 90,
+        "older": 91,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 64,
+        "firstWatches": 65,
         "rewatches": 38
       },
       "reviewBreakdown": {
         "reviewed": 0,
-        "notReviewed": 102
+        "notReviewed": 103
       },
       "averageRating": 4.1,
       "perDay": 0.29,
@@ -19173,12 +19237,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 102,
-          "days": 89
+          "films": 103,
+          "days": 90
         }
       ],
       "perWeekday": [
-        17,
+        18,
         9,
         11,
         9,
@@ -19198,7 +19262,7 @@
         7,
         20,
         15,
-        8
+        9
       ],
       "monthSeries": [
         {
@@ -19247,7 +19311,7 @@
         },
         {
           "month": "2026-12",
-          "count": 8
+          "count": 9
         }
       ],
       "weekSeries": [
@@ -19555,7 +19619,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 3
+          "count": 4
         },
         {
           "week": 52,
@@ -19597,7 +19661,7 @@
         },
         {
           "rating": 4.5,
-          "count": 28
+          "count": 29
         },
         {
           "rating": 5,
@@ -19644,7 +19708,7 @@
         {
           "decade": 2000,
           "label": "2000s",
-          "count": 6,
+          "count": 7,
           "averageRating": 3.5
         },
         {
@@ -19855,47 +19919,47 @@
           "slug": "primetime-2026"
         },
         {
-          "n": 102,
+          "n": 103,
           "kind": "latest",
-          "date": "2026-12-17",
-          "title": "Stalker",
-          "year": "1979",
-          "rating": 1.5,
-          "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+          "date": "2026-12-20",
+          "title": "The Piano Teacher",
+          "year": "2001",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:51062",
-          "lid": "28PO",
-          "slug": "stalker"
+          "filmUid": "film:50791",
+          "lid": "2886",
+          "slug": "the-piano-teacher"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 310,
-    "entries": 302,
-    "distinctFilms": 251,
+    "films": 311,
+    "entries": 303,
+    "distinctFilms": 252,
     "firstEntry": "2023-08-08",
-    "lastEntry": "2026-12-17",
-    "spanDays": 1228,
-    "daysActive": 181,
+    "lastEntry": "2026-12-20",
+    "spanDays": 1231,
+    "daysActive": 182,
     "multiFilmDays": 25,
     "rewatches": 57,
-    "liked": 179,
-    "rated": 301,
+    "liked": 180,
+    "rated": 302,
     "releaseBreakdown": {
       "sameYear": 34,
-      "older": 268,
+      "older": 269,
       "other": 0
     },
     "watchBreakdown": {
-      "firstWatches": 245,
+      "firstWatches": 246,
       "rewatches": 57
     },
     "reviewBreakdown": {
       "reviewed": 0,
-      "notReviewed": 302
+      "notReviewed": 303
     },
     "averageRating": 3.8,
     "perDay": 0.25,
@@ -19934,12 +19998,12 @@
       },
       {
         "year": 2026,
-        "films": 102,
-        "days": 89
+        "films": 103,
+        "days": 90
       }
     ],
     "perWeekday": [
-      39,
+      40,
       22,
       115,
       27,
@@ -19959,7 +20023,7 @@
       8,
       22,
       34,
-      37
+      38
     ],
     "monthSeries": [
       {
@@ -20124,7 +20188,7 @@
       },
       {
         "month": "2026-12",
-        "count": 8
+        "count": 9
       }
     ],
     "weekSeries": [],
@@ -20159,7 +20223,7 @@
       },
       {
         "rating": 4.5,
-        "count": 67
+        "count": 68
       },
       {
         "rating": 5,
@@ -20212,7 +20276,7 @@
       {
         "decade": 2000,
         "label": "2000s",
-        "count": 42,
+        "count": 43,
         "averageRating": 3.5
       },
       {
@@ -20609,18 +20673,18 @@
         "slug": "primetime-2026"
       },
       {
-        "n": 302,
+        "n": 303,
         "kind": "latest",
-        "date": "2026-12-17",
-        "title": "Stalker",
-        "year": "1979",
-        "rating": 1.5,
-        "url": "https://letterboxd.com/kennypickettfan/film/stalker/",
+        "date": "2026-12-20",
+        "title": "The Piano Teacher",
+        "year": "2001",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/kennypickettfan/film/the-piano-teacher/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:51062",
-        "lid": "28PO",
-        "slug": "stalker"
+        "filmUid": "film:50791",
+        "lid": "2886",
+        "slug": "the-piano-teacher"
       }
     ]
   }
